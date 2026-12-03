@@ -53,6 +53,8 @@
     <string name="api_config_key_label">API Key</string>
     <string name="api_config_key_hint_new">填写你的 DeepSeek API Key</string>
     <string name="api_config_key_hint_keep">已保存密钥，留空保留</string>
+    <string name="api_config_key_show">显示</string>
+    <string name="api_config_key_hide">隐藏</string>
     <string name="api_config_key_help">密钥经本机 Android Keystore 加密保存，不参与云备份，界面只显示首尾掩码；编辑时留空表示保留已保存的密钥。</string>
     <string name="api_config_meta_key">%1$s · %2$s</string>
     <string name="api_config_meta_missing">%1$s · 未保存密钥</string>

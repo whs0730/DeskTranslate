@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="screen_bg_center">#0D1620</color>
+    <color name="screen_bg_center">#0B0C10</color>
     <color name="glass_divider">#26FFFFFF</color>
     <color name="glass_ghost_pressed">#24FFFFFF</color>
 
